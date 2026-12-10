@@ -2,13 +2,10 @@ import {
   ArrowDown,
   ArrowUpRight,
   Braces,
-  Code2,
   Container,
   Database,
   GitBranch,
-  Layers3,
   ServerCog,
-  Sparkles,
 } from "lucide-react";
 import { useLanguage } from "@/i18n/use-language";
 
@@ -72,8 +69,8 @@ export default function HomePage() {
   return (
     <div className="overflow-hidden">
       <Hero />
-      <Skills />
       <Projects />
+      <Skills />
       <About />
       <Contact />
       <Footer />
@@ -88,19 +85,14 @@ function Hero() {
   return (
     <section
       id="home"
-      className="relative mx-auto flex min-h-[calc(100vh-5rem)] max-w-6xl items-center px-6 py-20 sm:px-8"
+      className="mx-auto flex max-w-6xl items-center px-6 py-20 sm:px-8 sm:py-28"
     >
-      <div className="pointer-events-none absolute -right-32 top-16 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
       <div className="relative max-w-4xl">
-        <div className="mb-8 inline-flex items-center gap-2 rounded-full border bg-card/70 px-4 py-2 text-sm text-muted-foreground shadow-sm backdrop-blur">
-          <span className="h-2 w-2 rounded-full bg-emerald-500" />
+        <div className="mb-5 text-sm font-medium text-muted-foreground">
           {copy.role}
         </div>
 
-        <p className="mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-          {copy.greeting}
-        </p>
-        <h1 className="font-heading text-5xl leading-[1.05] font-semibold tracking-tight sm:text-7xl lg:text-8xl">
+        <h1 className="font-heading text-4xl leading-tight font-semibold tracking-tight sm:text-6xl">
           {copy.title}
         </h1>
         <p className="mt-8 max-w-2xl text-lg leading-8 text-muted-foreground sm:text-xl">
@@ -213,21 +205,21 @@ function Projects() {
             href={project.href}
             target="_blank"
             rel="noreferrer"
-            className="group flex min-h-80 flex-col rounded-3xl border bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-foreground/20 hover:shadow-xl sm:p-9"
+            className={`group flex flex-col rounded-2xl border bg-card p-7 transition hover:border-foreground/30 sm:p-9 ${project.id === "razorstore" ? "md:col-span-2" : ""}`}
           >
             <div className="flex items-start justify-between">
               <span className="font-mono text-sm text-muted-foreground">
-                {project.number}
+                {project.id === "razorstore" ? copy.featured : project.number}
               </span>
               <span className="flex h-10 w-10 items-center justify-center rounded-full border transition group-hover:bg-primary group-hover:text-primary-foreground">
                 <ArrowUpRight className="h-4 w-4" />
               </span>
             </div>
-            <div className="mt-auto pt-12">
+            <div className="mt-auto pt-6">
               <h3 className="font-heading text-3xl font-semibold">
                 {copy.items[project.id].title}
               </h3>
-              <p className="mt-4 leading-7 text-muted-foreground">
+              <p className="mt-4 max-w-3xl leading-7 text-muted-foreground">
                 {copy.items[project.id].description}
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
@@ -266,23 +258,9 @@ function About() {
         <div className="space-y-6 text-lg leading-8 opacity-80">
           <p>{copy.introduction}</p>
           <p>{copy.description}</p>
-          <div className="grid grid-cols-2 gap-4 pt-5 sm:grid-cols-3">
-            <AboutItem icon={Code2} label={copy.cleanCode} />
-            <AboutItem icon={Layers3} label={copy.fullStack} />
-            <AboutItem icon={Sparkles} label={copy.alwaysLearning} />
-          </div>
         </div>
       </div>
     </section>
-  );
-}
-
-function AboutItem({ icon: Icon, label }: { icon: typeof Code2; label: string }) {
-  return (
-    <div className="border-t border-primary-foreground/20 pt-4">
-      <Icon className="mb-3 h-5 w-5" />
-      <span className="text-sm font-medium">{label}</span>
-    </div>
   );
 }
 
@@ -292,16 +270,15 @@ function Contact() {
 
   return (
     <section id="contact" className="mx-auto max-w-6xl px-6 py-24 sm:px-8 sm:py-32">
-      <div className="relative overflow-hidden rounded-3xl border bg-card px-7 py-16 text-center shadow-sm sm:px-12 sm:py-24">
-        <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-64 -translate-x-1/2 rounded-full bg-primary/5 blur-3xl" />
-        <div className="relative mx-auto max-w-2xl">
+      <div className="rounded-2xl border bg-card px-7 py-10 sm:px-12 sm:py-14">
+        <div className="max-w-2xl">
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-muted-foreground">
             {copy.eyebrow}
           </p>
-          <h2 className="font-heading text-4xl font-semibold tracking-tight sm:text-6xl">
+          <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
             {copy.title}
           </h2>
-          <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-muted-foreground">
+          <p className="mt-4 max-w-xl text-lg leading-8 text-muted-foreground">
             {copy.description}
           </p>
           <a

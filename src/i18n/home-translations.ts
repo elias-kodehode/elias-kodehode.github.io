@@ -1,98 +1,96 @@
 const en = {
   hero: {
     role: "Full-stack developer",
-    greeting: "Hello, I'm Elias Sørensen",
-    title: "I build useful software for the web.",
+    greeting: "My personal portfolio",
+    title: "Hi, I'm Elias Sørensen.",
     description:
-      "I work across modern frontends and .NET backends, turning ideas into clear, dependable digital products.",
+      "I'm a full-stack developer working mostly with C# and .NET, as well as React and TypeScript. Right now I'm building a webshop with Razor Pages and getting more comfortable writing SQL by hand.",
     viewWork: "View my work",
     githubProfile: "GitHub profile",
   },
   skills: {
-    eyebrow: "What I work with",
-    title: "From interface to infrastructure.",
+    eyebrow: "My toolbox",
+    title: "Technologies I use",
     description:
-      "A practical toolkit for building complete web applications, with an emphasis on readable code and reliable foundations.",
+      "These are the tools I've been using in my own projects.",
     items: {
       csharp: {
         title: "C# & .NET",
-        description: "APIs, authentication, LINQ, and maintainable backend services.",
+        description: "ASP.NET Core APIs and Razor Pages, Identity, LINQ and business logic in C#.",
       },
       react: {
         title: "TypeScript & React",
-        description: "Responsive interfaces built with reusable, accessible components.",
+        description: "React components, TypeScript and responsive web interfaces.",
       },
       data: {
         title: "Data & APIs",
-        description: "REST integrations, structured data, and end-to-end application flows.",
+        description: "SQL Server, PostgreSQL, EF Core, Dapper and working with external APIs.",
       },
       docker: {
         title: "Docker & Aspire",
-        description: "Local orchestration and consistent development environments.",
+        description: "Docker Compose for app and database containers, Aspire for local orchestration, and GitHub Actions for CI.",
       },
     },
   },
   projects: {
-    eyebrow: "Selected work",
-    title: "Projects that show how I build.",
+    eyebrow: "On GitHub",
+    title: "My projects",
     description:
-      "A selection of frontend, backend, and full-stack work from my public GitHub repositories.",
+      "Some of the applications and experiments I've built while learning web development. Each card links to its source code.",
     allRepositories: "All repositories",
+    featured: "Featured project · 01",
     items: {
       razorstore: {
         title: "RazorStore",
         description:
-          "A full-stack webshop built to learn ASP.NET Core Razor Pages, with product search, simulated checkout, Identity authentication and an admin dashboard powered by Dapper SQL queries. Docker Compose and GitHub Actions provide a reproducible, automatically tested development setup.",
+          "I started this webshop to learn Razor Pages. It now has category filters, a basket, checkout with simulated credit and an admin dashboard. I've also been learning handwritten SQL with Dapper and set up Docker Compose with a GitHub Actions smoke test.",
         tags: ["C#", ".NET 11", "Razor Pages", "SQL Server", "EF Core", "Dapper", "Bootstrap", "Docker", "GitHub Actions"],
       },
       ecommerce: {
         title: "ECommerce",
         description:
-          "An e-commerce API built with .NET 10, featuring product management, validation, and paginated listings with PostgreSQL, Entity Framework Core, and Aspire.",
+          "A .NET 10 e-commerce API with product management, validation and pagination. It uses PostgreSQL and EF Core, with Aspire for local development.",
         tags: ["C#", ".NET 10", "PostgreSQL", "EF Core", "Aspire"],
       },
       gutendex: {
         title: "Gutendex v2",
         description:
-          "A TypeScript application built around the Gutendex book catalogue API, focused on discovering and working with public book data.",
+          "A React and TypeScript project for exploring the public Gutendex book catalogue.",
         tags: ["TypeScript", "React", "REST API"],
       },
       cms: {
         title: "CMS REST API",
         description:
-          "A C# REST API for managing content and prizes, created as an advanced backend project with a clear API-first structure.",
+          "A REST API in C# for managing content and prizes.",
         tags: ["C#", ".NET", "REST API"],
       },
       dashboard: {
         title: "Personal Data Dashboard",
         description:
-          "A JavaScript dashboard project focused on presenting personal user data through a clear, usable interface.",
+          "A JavaScript dashboard for displaying personal user data.",
         tags: ["JavaScript", "Dashboard", "Data"],
       },
       ai: {
         title: "AI + C# Integration",
         description:
-          "An experiment in connecting AI capabilities to a C# application and shaping the result into a usable software experience.",
+          "A small experiment with integrating AI into a C# application.",
         tags: ["C#", ".NET", "AI"],
       },
     },
   },
   about: {
     eyebrow: "About me",
-    title: "Curious by nature. Practical by choice.",
+    title: "How I learn",
     introduction:
-      "I'm Elias, a developer who enjoys understanding the whole product—from the interface people use to the services and data behind it.",
+      "I like learning by building something I can actually use. With RazorStore, I started with Razor Pages and gradually added more features as I got familiar with how the application worked.",
     description:
-      "My projects span React, TypeScript, C#, .NET, APIs, and containerized development. I learn by building, testing ideas, and improving the details that make software easier to use and maintain.",
-    cleanCode: "Clean code",
-    fullStack: "Full stack",
-    alwaysLearning: "Always learning",
+      "More recently I've been writing SQL queries myself alongside EF Core. I want to understand what happens between a page request and the database, and why I'd choose one approach over another. I also set up Docker and CI so others can run the project without having to configure SQL Server separately.",
   },
   contact: {
     eyebrow: "On GitHub",
-    title: "Explore more of my work.",
+    title: "Find me on GitHub",
     description:
-      "Browse my repositories to see what I'm building and how I work.",
+      "My source code, project documentation and experiments are available on GitHub.",
     viewGithub: "View my GitHub",
   },
   footer: {
@@ -103,98 +101,96 @@ const en = {
 const nb = {
   hero: {
     role: "Fullstack-utvikler",
-    greeting: "Hei, jeg er Elias Sørensen",
-    title: "Jeg lager nyttig programvare for nettet.",
+    greeting: "Min portefølje",
+    title: "Hei, jeg heter Elias Sørensen.",
     description:
-      "Jeg jobber med moderne frontend og backend i .NET, og gjør ideer til oversiktlige, pålitelige digitale produkter.",
+      "Jeg er fullstack-utvikler og jobber mest med C# og .NET, i tillegg til React og TypeScript. For tiden bygger jeg en nettbutikk med Razor Pages og øver på å skrive SQL-spørringer selv.",
     viewWork: "Se prosjektene mine",
     githubProfile: "GitHub-profil",
   },
   skills: {
-    eyebrow: "Dette jobber jeg med",
-    title: "Fra grensesnitt til infrastruktur.",
+    eyebrow: "Verktøykassen min",
+    title: "Teknologier jeg bruker",
     description:
-      "Et praktisk sett med verktøy for å bygge komplette nettapplikasjoner, med vekt på lesbar kode og et solid fundament.",
+      "Dette er teknologiene jeg har brukt i mine egne prosjekter.",
     items: {
       csharp: {
         title: "C# & .NET",
-        description: "API-er, autentisering, LINQ og backend-tjenester som er enkle å vedlikeholde.",
+        description: "ASP.NET Core API-er og Razor Pages, Identity, LINQ og forretningslogikk i C#.",
       },
       react: {
         title: "TypeScript & React",
-        description: "Responsive grensesnitt med gjenbrukbare og universelt utformede komponenter.",
+        description: "React-komponenter, TypeScript og responsive nettsider.",
       },
       data: {
         title: "Data og API-er",
-        description: "REST-integrasjoner, strukturerte data og sammenhengende flyt gjennom hele applikasjonen.",
+        description: "SQL Server, PostgreSQL, EF Core, Dapper og integrasjon mot eksterne API-er.",
       },
       docker: {
         title: "Docker & Aspire",
-        description: "Lokal orkestrering og enhetlige utviklingsmiljøer.",
+        description: "Docker Compose for app og database, Aspire for lokal orkestrering og GitHub Actions for CI.",
       },
     },
   },
   projects: {
-    eyebrow: "Utvalgte prosjekter",
-    title: "Prosjekter som viser hvordan jeg bygger.",
+    eyebrow: "På GitHub",
+    title: "Mine prosjekter",
     description:
-      "Et utvalg av frontend-, backend- og fullstack-prosjekter fra mine offentlige GitHub-repositorier.",
+      "Noen av applikasjonene og eksperimentene jeg har laget mens jeg lærer webutvikling. Hvert kort lenker til kildekoden.",
     allRepositories: "Alle repositorier",
+    featured: "Fremhevet prosjekt · 01",
     items: {
       razorstore: {
         title: "RazorStore",
         description:
-          "En fullstack-nettbutikk utviklet for å lære ASP.NET Core Razor Pages, med produktsøk, simulerte kjøp, autentisering med Identity og et administrasjonspanel med SQL-spørringer gjennom Dapper. Docker Compose og GitHub Actions gir et reproduserbart utviklingsmiljø med automatisert testing.",
+          "Jeg startet denne nettbutikken for å lære Razor Pages. Den har nå kategorifiltrering, handlekurv, kjøp med simulert kreditt og et administrasjonspanel. Jeg har også øvd på SQL med Dapper og satt opp Docker Compose med en enkel oppstartstest i GitHub Actions.",
         tags: ["C#", ".NET 11", "Razor Pages", "SQL Server", "EF Core", "Dapper", "Bootstrap", "Docker", "GitHub Actions"],
       },
       ecommerce: {
         title: "ECommerce",
         description:
-          "Et API for netthandel bygget med .NET 10, med produktadministrasjon, validering og paginerte produktlister, samt PostgreSQL, Entity Framework Core og Aspire.",
+          "Et nettbutikk-API i .NET 10 med produktadministrasjon, validering og paginering. Bruker PostgreSQL og EF Core, med Aspire til lokal utvikling.",
         tags: ["C#", ".NET 10", "PostgreSQL", "EF Core", "Aspire"],
       },
       gutendex: {
         title: "Gutendex v2",
         description:
-          "En TypeScript-applikasjon bygget rundt API-et til bokkatalogen Gutendex, med fokus på å utforske og bruke offentlig tilgjengelige bokdata.",
+          "Et React- og TypeScript-prosjekt for å utforske den offentlige bokkatalogen Gutendex.",
         tags: ["TypeScript", "React", "REST API"],
       },
       cms: {
         title: "CMS REST API",
         description:
-          "Et REST-API i C# for å administrere innhold og premier, laget som et avansert backend-prosjekt der API-et står sentralt i strukturen.",
+          "Et REST-API i C# for administrasjon av innhold og premier.",
         tags: ["C#", ".NET", "REST API"],
       },
       dashboard: {
         title: "Personal Data Dashboard",
         description:
-          "Et JavaScript-prosjekt som viser personlige brukerdata i et oversiktlig og brukervennlig dashbord.",
+          "Et dashbord i JavaScript for visning av personlige brukerdata.",
         tags: ["JavaScript", "Dashbord", "Data"],
       },
       ai: {
         title: "AI + C# Integration",
         description:
-          "Et eksperiment med å koble kunstig intelligens til en C#-applikasjon og gjøre resultatet til en brukervennlig programvareopplevelse.",
+          "Et eksperiment med å integrere kunstig intelligens i en C#-applikasjon.",
         tags: ["C#", ".NET", "KI"],
       },
     },
   },
   about: {
     eyebrow: "Om meg",
-    title: "Nysgjerrig av natur. Praktisk når jeg bygger.",
+    title: "Slik lærer jeg",
     introduction:
-      "Jeg er Elias, en utvikler som liker å forstå hele produktet – fra grensesnittet folk bruker, til tjenestene og dataene bak.",
+      "Jeg liker å lære ved å bygge noe jeg faktisk kan bruke. Med RazorStore begynte jeg med Razor Pages og la gradvis til flere funksjoner etter hvert som jeg forstod hvordan applikasjonen fungerte.",
     description:
-      "Prosjektene mine omfatter React, TypeScript, C#, .NET, API-er og utvikling med containere. Jeg lærer ved å bygge, teste ideer og forbedre detaljene som gjør programvare enklere å bruke og vedlikeholde.",
-    cleanCode: "Ryddig kode",
-    fullStack: "Fullstack",
-    alwaysLearning: "Lærer hele tiden",
+      "I det siste har jeg skrevet egne SQL-spørringer ved siden av EF Core. Jeg vil forstå hva som skjer mellom en sideforespørsel og databasen, og hvorfor jeg velger én løsning fremfor en annen. Jeg har også satt opp Docker og CI slik at andre kan kjøre prosjektet uten å konfigurere SQL Server separat.",
   },
   contact: {
     eyebrow: "På GitHub",
-    title: "Se mer av det jeg lager.",
+    title: "Finn meg på GitHub",
     description:
-      "Utforsk repositoriene mine for å se hva jeg lager og hvordan jeg jobber.",
+      "Kildekoden, prosjektdokumentasjonen og eksperimentene mine ligger på GitHub.",
     viewGithub: "Se GitHub-profilen min",
   },
   footer: {
