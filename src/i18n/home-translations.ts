@@ -39,6 +39,12 @@ const en = {
       "A selection of frontend, backend, and full-stack work from my public GitHub repositories.",
     allRepositories: "All repositories",
     items: {
+      razorstore: {
+        title: "RazorStore",
+        description:
+          "A full-stack webshop built to learn ASP.NET Core Razor Pages, with product search, simulated checkout, Identity authentication and an admin dashboard powered by Dapper SQL queries. Docker Compose and GitHub Actions provide a reproducible, automatically tested development setup.",
+        tags: ["C#", ".NET 11", "Razor Pages", "SQL Server", "EF Core", "Dapper", "Bootstrap", "Docker", "GitHub Actions"],
+      },
       ecommerce: {
         title: "ECommerce",
         description:
@@ -135,6 +141,12 @@ const nb = {
       "Et utvalg av frontend-, backend- og fullstack-prosjekter fra mine offentlige GitHub-repositorier.",
     allRepositories: "Alle repositorier",
     items: {
+      razorstore: {
+        title: "RazorStore",
+        description:
+          "En fullstack-nettbutikk utviklet for å lære ASP.NET Core Razor Pages, med produktsøk, simulerte kjøp, autentisering med Identity og et administrasjonspanel med SQL-spørringer gjennom Dapper. Docker Compose og GitHub Actions gir et reproduserbart utviklingsmiljø med automatisert testing.",
+        tags: ["C#", ".NET 11", "Razor Pages", "SQL Server", "EF Core", "Dapper", "Bootstrap", "Docker", "GitHub Actions"],
+      },
       ecommerce: {
         title: "ECommerce",
         description:

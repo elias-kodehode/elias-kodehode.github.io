@@ -33,29 +33,34 @@ const skills = [
 
 const projects = [
   {
+    id: "razorstore",
+    href: "https://github.com/elias-kodehode/RazorStoreApp",
+    number: "01",
+  },
+  {
     id: "ecommerce",
     href: "https://github.com/elias-kodehode/ECommerce",
-    number: "01",
+    number: "02",
   },
   {
     id: "gutendex",
     href: "https://github.com/elias-kodehode/gutendexv2",
-    number: "02",
+    number: "03",
   },
   {
     id: "cms",
     href: "https://github.com/elias-kodehode/cms-rest-api",
-    number: "03",
+    number: "04",
   },
   {
     id: "dashboard",
     href: "https://github.com/elias-kodehode/personlig-data-dashboard",
-    number: "04",
+    number: "05",
   },
   {
     id: "ai",
     href: "https://github.com/elias-kodehode/csharp-ai-integration",
-    number: "05",
+    number: "06",
   },
 ] as const;
 
